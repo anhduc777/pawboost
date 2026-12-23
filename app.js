@@ -10,9 +10,9 @@ let imgBitmap = null, pawModel = null, adoptModel = null;
 async function loadModels() {
   const opt = { executionProviders: ["wasm"] };
   window.__loadStep = "paw";
-  pawModel = await ort.InferenceSession.create("/pawpularity.onnx", opt);
+  pawModel = await ort.InferenceSession.create("pawpularity.onnx", opt);
   window.__loadStep = "adopt";
-  try { adoptModel = await ort.InferenceSession.create("/adoption.onnx", opt); } catch(e) { adoptModel = null; }
+  try { adoptModel = await ort.InferenceSession.create("adoption.onnx", opt); } catch(e) { adoptModel = null; }
   window.__loadStep = "done";
   $("analyze").disabled = !imgBitmap;
 }
