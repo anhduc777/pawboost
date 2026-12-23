@@ -51,7 +51,7 @@ A **web app** (works on mobile) that runs **100% in the browser**:
 
 ## Demo
 - Live app: https://anhduc777.github.io/pawboost/
-- Walkthrough video (1:52, silent demo with real model outputs): https://raw.githubusercontent.com/anhduc777/pawboost/main/media/pawboost_demo.mp4
+- Walkthrough video (1:52, narrated demo with real model outputs): https://cdn.jsdelivr.net/gh/anhduc777/pawboost@main/media/pawboost_demo.mp4
 - Screenshots: media/shot1–shot3 in the repo (real on-device inference results)
 - Code: https://github.com/anhduc777/pawboost
 - Validation notebook: attached under Project Files.
