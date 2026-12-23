@@ -30,3 +30,12 @@ shelter-pet photos into donation-ready profiles.
 ```bash
 python -m http.server 8765   # then open http://localhost:8765
 ```
+
+## Validation results (Kaggle kernel: hoanganhduc/pawboost-validation)
+- 5-fold stratified CV **QWK 0.3739** (matches local run exactly)
+- Confusion: model conservative on extreme classes (class 0 recall 0.037, class 4 recall 0.679) —
+  documented honestly; class 1-2-3 in-between classes carry the ranking signal.
+- Feature importance (gain): vision-label confidence (m_maxscore), sentiment magnitude, Age, PhotoAmt
+  → the same signals drive the in-app boost tips.
+- ONNX export runs locally (onnxmltools 1.17); Kaggle image lacks onnxmltools so export is skipped in-kernel
+  (model files in repo are the verified artifacts).

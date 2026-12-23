@@ -1,0 +1,26 @@
+[{"stream_name":"stdout","time":12.493943236,"data":"BASE = /kaggle/input/pawboost-data-mirror\n"}
+,{"stream_name":"stdout","time":12.831127164,"data":"train: (14993, 24) | target dist: {0: 410, 1: 3090, 2: 4037, 3: 3259, 4: 4197}\n"}
+,{"stream_name":"stdout","time":847.135225572,"data":"features built: (14993, 29)\n"}
+,{"stream_name":"stdout","time":861.874024098,"data":"\n"}
+,{"stream_name":"stdout","time":861.874409714,"data":"=== AdoptionSpeed 5-fold CV QWK: 0.3739 ===\n"}
+,{"stream_name":"stdout","time":861.874530134,"data":"confusion matrix (rows=true, cols=pred):\n"}
+,{"stream_name":"stdout","time":861.877904082,"data":"[[  15  139  111   39  106]\n"}
+,{"stream_name":"stdout","time":861.877942908,"data":" [  11 1036 1182  284  577]\n"}
+,{"stream_name":"stdout","time":861.877949594,"data":" [   4  810 1644  537 1042]\n"}
+,{"stream_name":"stdout","time":861.877954959,"data":" [   1  476 1048  713 1021]\n"}
+,{"stream_name":"stdout","time":861.877963518,"data":" [   1  338  734  275 2849]]\n"}
+,{"stream_name":"stdout","time":861.878854317,"data":"class 0: recall=0.037 (n=410)\n"}
+,{"stream_name":"stdout","time":861.879340786,"data":"class 1: recall=0.335 (n=3090)\n"}
+,{"stream_name":"stdout","time":861.879779182,"data":"class 2: recall=0.407 (n=4037)\n"}
+,{"stream_name":"stdout","time":861.880065105,"data":"class 3: recall=0.219 (n=3259)\n"}
+,{"stream_name":"stdout","time":861.88055245,"data":"class 4: recall=0.679 (n=4197)\n"}
+,{"stream_name":"stdout","time":861.881387056,"data":"ONNX export skipped: No module named 'onnxmltools'\n"}
+,{"stream_name":"stdout","time":861.881587918,"data":"\n"}
+,{"stream_name":"stdout","time":861.88189823,"data":"Done. QWK = 0.3739 | model powers github.com/anhduc777/pawboost\n"}
+,{"stream_name":"stderr","time":865.810007737,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":865.810043708,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":866.194563439,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":866.194598496,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":867.264335782,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":868.750587791,"data":"[NbConvertApp] Writing 304578 bytes to __results__.html\n"}
+]
